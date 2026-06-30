@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Haven",
+  "description": "A premium pizza restaurant website featuring online ordering, table reservations, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
